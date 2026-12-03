@@ -1,0 +1,17 @@
+{
+  "name": "MING HIUS CHINESE LEARNING OS",
+  "short_name": "Ming Hius OS",
+  "description": "Hệ thống tự học tiếng Trung Hán 1–6 kết hợp NotebookLM 0-Token & Google Workspace",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#C41E3A",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
